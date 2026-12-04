@@ -14,11 +14,11 @@ The plugin sends data to your Signalbash account to display your activity over t
 <!-- LIVE_STATS_START -->
 | Rank | DAW | Users | Activity |
 | ---: | --- | ---: | ---: |
-| 1 | Ableton Live | 24 | 22h 45m 20s |
-| 2 | Reaper | 13 | 14h 18m 54s |
-| 3 | FL Studio | 8 | 4h 11m 18s |
-| 4 | Apple Logic | 7 | 10h 0m 17s |
-| 5 | Unknown | 5 | 4h 59m 52s |
+| 1 | Ableton Live | 23 | 22h 42m 46s |
+| 2 | Reaper | 12 | 14h 35m 59s |
+| 3 | Apple Logic | 5 | 9h 20m 35s |
+| 4 | Unknown | 5 | 4h 8m 53s |
+| 5 | FL Studio | 5 | 3h 55m 54s |
 
-_Last updated: December 2, 2026 at 20:49 UTC._
+_Last updated: December 4, 2026 at 00:29 UTC._
 <!-- LIVE_STATS_END -->
